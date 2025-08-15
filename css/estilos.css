@@ -35,23 +35,45 @@ nav ul li button {
     background-color:rgb(35, 35, 35);
     border-radius: 15px;
     padding: 10px 25px 10px 25px;
+    text-decoration: none;
+
+}
+
+nav ul li a {
+    font-family: "Inter", sans-serif;
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: rgb(35, 35, 35);
+    color: rgb(219, 104, 1);
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    border:2px outset rgba(81, 80, 80, 0.438);
+}
+
+nav ul li a:hover {
+    background-color: rgb(62, 48, 36);
 }
 
 /*propósito*/
 .landing-page {
     font-family: "Inter", sans-serif;
-    color: white;
+    color: rgb(255, 255, 255);
     background-color: rgb(35, 35, 35);
-    padding-top: 30px;
+    padding-top: 60px;
     text-align: center;
 }
 .landing-page h1 {
+    color: rgb(219, 104, 1);;
     font-weight: bold;
-    font-size: 40px;
+    font-size: 65px;
 }
 .landing-page p {
-    padding-top: 15px;
-    font-size: 20px;
+    padding-top: 35px;
+    font-size: 25px;
     margin-left: 200px;
     margin-right: 200px;
     
@@ -70,8 +92,10 @@ nav ul li button {
 
 .container-descubrir-colecciones{
     width: 70%;
-    padding-top: 50px;
+    padding-top: 120px;
     color: white;
+    padding-left: 50%;
+    font-size: 30px;
 }
 
 .form-title-container{
@@ -79,7 +103,7 @@ nav ul li button {
     flex-direction: column;
     justify-content: space-between;
     display: inline-block;
-    padding-top: 10px;
+    padding-top: 20px;
 }
 
 .form-title-container input {
@@ -97,4 +121,42 @@ nav ul li button {
     border-radius: 20px;
     font-size: 14px;
     padding: 10px 25px 10px 25px;
+}
+
+
+/*Contenedor colecciones*/
+.Contenedor_colecciones{
+    padding-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.colección{
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.colección img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.texto_coleccion {
+    font-family: "Inter", sans-serif;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 15px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+.texto_coleccion h3 {
+    font-weight: bolder;
+    text-decoration: underline;
 }
