@@ -1,0 +1,100 @@
+body {
+    background-color: rgb(35, 35, 35);
+}
+/*header*/
+header {
+    background-color: rgb(35, 35, 35);
+    height: 65px;
+    width: 100vw;
+}
+header div {
+    height: 100%;
+    width: 95%;
+}
+.img-logo {
+    height: 100%;
+    display: inline-block;
+}
+/*menu header (subí un hecho e ingresá)*/
+nav {
+    display: inline;
+    float: right;
+}
+nav ul {
+    display: inline-block;
+}
+nav ul li {
+    display: inline-block;
+    margin-top: 20px;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+nav ul li button {
+    font-family: "Inter", sans-serif;
+    color: rgb(219, 104, 1);
+    background-color:rgb(35, 35, 35);
+    border-radius: 15px;
+    padding: 10px 25px 10px 25px;
+}
+
+/*propósito*/
+.landing-page {
+    font-family: "Inter", sans-serif;
+    color: white;
+    background-color: rgb(35, 35, 35);
+    padding-top: 30px;
+    text-align: center;
+}
+.landing-page h1 {
+    font-weight: bold;
+    font-size: 40px;
+}
+.landing-page p {
+    padding-top: 15px;
+    font-size: 20px;
+    margin-left: 200px;
+    margin-right: 200px;
+    
+}
+
+/*buscar colecciones*/
+.main-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    font-family: "Inter",sans-serif;
+    font-weight: bolder;
+}
+
+.container-descubrir-colecciones{
+    width: 70%;
+    padding-top: 50px;
+    color: white;
+}
+
+.form-title-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    display: inline-block;
+    padding-top: 10px;
+}
+
+.form-title-container input {
+   padding-left: 25px;
+    border-radius: 20px;
+    padding: 10px 25px 10px 25px;
+}
+
+.btn-buscar-colecciones{
+    font-family: "Inter",sans-serif;
+    font-weight: bold;
+    background-color: rgb(219, 104, 1);
+    border: none;
+    color: black;
+    border-radius: 20px;
+    font-size: 14px;
+    padding: 10px 25px 10px 25px;
+}
